@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Anandakannan S — Frontend Developer</title>
+    <link rel="manifest" href="manifest.json">
     <meta
       name="description"
       content="Anandakannan S — Frontend Developer skilled in HTML5, CSS3, JavaScript, React.js. Building clean, accessible, and high-performance web experiences."
@@ -2546,6 +2547,18 @@
         }
         window.location.href = `mailto:anandakannan50@gmail.com?subject=${encodeURIComponent(s || "Portfolio Contact")}&body=${encodeURIComponent(`Name: ${n}\nEmail: ${e}\n\n${m}`)}`;
       }
+
+      if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js")
+        .then((registration) => {
+          console.log("Service Worker registered successfully:", registration);
+        })
+        .catch((error) => {
+          console.error("Service Worker registration failed:", error);
+        });
+    });
+  }
     </script>
   </body>
 </html>
