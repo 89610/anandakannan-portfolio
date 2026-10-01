@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Anandakannan S — Frontend Developer</title>
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="manifest.json" />
     <meta
       name="description"
       content="Anandakannan S — Frontend Developer skilled in HTML5, CSS3, JavaScript, React.js. Building clean, accessible, and high-performance web experiences."
@@ -1483,7 +1483,10 @@
               <a href="#projects" class="btn bo"
                 ><i class="bi bi-folder2-open"></i> View Projects</a
               >
-              <a href="frontend_Developer_ak.pdf" download class="btn bo"
+              <a
+                href="Anandakannan_Frontend_Developer_CV.pdf"
+                download
+                class="btn bo"
                 ><i class="bi bi-download"></i> Resume</a
               >
             </div>
@@ -2549,16 +2552,20 @@
       }
 
       if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js")
-        .then((registration) => {
-          console.log("Service Worker registered successfully:", registration);
-        })
-        .catch((error) => {
-          console.error("Service Worker registration failed:", error);
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("./sw.js")
+            .then((registration) => {
+              console.log(
+                "Service Worker registered successfully:",
+                registration,
+              );
+            })
+            .catch((error) => {
+              console.error("Service Worker registration failed:", error);
+            });
         });
-    });
-  }
+      }
     </script>
   </body>
 </html>
